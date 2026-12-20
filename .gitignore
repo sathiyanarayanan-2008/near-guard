@@ -26,8 +26,8 @@ test-results/
 backend/data/
 backend/models/*.pt
 backend/models/*.onnx
-data/
-models/
+/data/
+/models/
 *.db
 *.sqlite
 *.sqlite3
