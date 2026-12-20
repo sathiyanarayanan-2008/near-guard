@@ -20,7 +20,7 @@
 - [x] Submission archive `NearGuard_AI_Team_Hackers.zip` generated and extraction-verified.
 
 ## Remaining Actions for Team Before Portal Upload
-- [ ] Push local Git repository to GitHub remote (`git remote add origin <repo-url> && git push -u origin main`).
+- [x] Push local Git repository to GitHub remote (`https://github.com/sathiyanarayanan-2008/near-guard`).
 - [ ] Optional: Deploy `frontend/` to Vercel and `backend/` via Docker (Render/Railway/Fly/Cloud Run), then verify `VITE_API_BASE_URL` and `CORS_ORIGINS`.
 - [ ] Record the <=2-minute demo video using [DEMO_SCRIPT.md](DEMO_SCRIPT.md) and paste the video + GitHub links into Section 7 of `README.md`.
 - [ ] Perform a quick manual visual walkthrough at `http://127.0.0.1:5173/` in Chrome (desktop & mobile width) before recording.

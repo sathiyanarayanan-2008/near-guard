@@ -134,9 +134,10 @@ All numbers below were directly measured on Windows 11 (8 logical CPUs, 15.4 GB 
 
 ## 7. Demo and Pitch Links
 
+- **GitHub Repository:** https://github.com/sathiyanarayanan-2008/near-guard
 - **2-Minute Demonstration Video Script:** [documentation/DEMO_SCRIPT.md](documentation/DEMO_SCRIPT.md)
 - **Final Submission Checklist:** [documentation/SUBMISSION_CHECKLIST.md](documentation/SUBMISSION_CHECKLIST.md)
-- **Hosted Demo / Pitch Video URL:** *Local reproduction ready (`http://127.0.0.1:5173` / `http://127.0.0.1:8000`); add public GitHub/Vercel/YouTube links after uploading.*
+- **Hosted Demo / Pitch Video URL:** *Local reproduction ready (`http://127.0.0.1:5173` / `http://127.0.0.1:8000`); add Vercel/YouTube links after uploading.*
 
 ## 8. Team
 
