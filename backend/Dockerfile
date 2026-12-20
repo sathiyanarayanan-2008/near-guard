@@ -26,8 +26,8 @@ COPY backend/ /app/backend/
 COPY scripts/download_models.py /app/scripts/download_models.py
 COPY sample_data/ /app/sample_data/
 
-# Optional build-time weight download: docker build --build-arg DOWNLOAD_YOLO=true
-ARG DOWNLOAD_YOLO=false
+# Pre-download yolov8n.pt weights at build time by default for Render/cloud containers
+ARG DOWNLOAD_YOLO=true
 RUN if [ "$DOWNLOAD_YOLO" = "true" ]; then python /app/scripts/download_models.py; fi
 
 RUN mkdir -p /app/backend/data/storage /app/backend/data/simulations /app/backend/data/ultralytics /app/backend/models
