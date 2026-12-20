@@ -1,0 +1,34 @@
+{
+  "name": "Urban 4-Leg Mixed-VRU Intersection",
+  "caveat": "Illustrative simulated intersection for comparative intervention testing; not calibrated to a physical road site.",
+  "scenarios": [
+    {
+      "id": "baseline",
+      "label": "Scenario A — Baseline Unprotected Crossing (50 km/h)",
+      "approach_speed_kmh": 50.0,
+      "center_node_type": "priority",
+      "impatience": 0.35
+    },
+    {
+      "id": "speed_management",
+      "label": "Scenario B — Traffic Calming / Speed Management (30 km/h)",
+      "approach_speed_kmh": 30.0,
+      "center_node_type": "priority",
+      "impatience": 0.10
+    },
+    {
+      "id": "crossing_protection",
+      "label": "Scenario C — Signalized Crossing Protection (<= 20 km/h crossing)",
+      "approach_speed_kmh": 30.0,
+      "center_node_type": "traffic_light",
+      "impatience": 0.10
+    }
+  ],
+  "default_demand": {
+    "vehicle_demand_vph": 420,
+    "motorcycle_share": 0.35,
+    "pedestrian_demand_pph": 180,
+    "duration_sec": 240,
+    "seeds": [42, 101]
+  }
+}

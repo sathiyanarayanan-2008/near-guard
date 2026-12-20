@@ -1,0 +1,23 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      args:
+        DOWNLOAD_YOLO: "true"
+    container_name: nearguard-backend
+    ports:
+      - "8000:8000"
+    environment:
+      APP_ENV: ${APP_ENV:-production}
+      LOCAL_DEMO_MODE: ${LOCAL_DEMO_MODE:-false}
+      SECRET_KEY: ${SECRET_KEY:-replace-with-long-random-secret}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173,http://127.0.0.1:5173}
+      DATABASE_URL: ${DATABASE_URL:-sqlite:///./data/nearguard.db}
+      YOLO_MODEL_PATH: /app/backend/models/yolov8n.pt
+    volumes:
+      - nearguard_data:/app/backend/data
+    restart: unless-stopped
+
+volumes:
+  nearguard_data:

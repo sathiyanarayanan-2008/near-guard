@@ -1,0 +1,28 @@
+<routes>
+    <vType id="passenger_car" vClass="passenger" accel="2.6" decel="4.5" length="4.5" maxSpeed="13.89" sigma="0.5" impatience="0.35" color="0.22,0.74,0.97"/>
+    <vType id="motorcycle" vClass="motorcycle" accel="3.4" decel="5.0" length="2.1" width="0.8" maxSpeed="14.58" sigma="0.5" impatience="0.35" color="0.96,0.62,0.04"/>
+    <vType id="pedestrian" vClass="pedestrian" maxSpeed="1.35" width="0.6" length="0.4" color="0.13,0.83,0.73"/>
+
+    <route id="r_we" edges="W2C C2E"/>
+    <route id="r_ew" edges="E2C C2W"/>
+    <route id="r_sn" edges="S2C C2N"/>
+    <route id="r_ns" edges="N2C C2S"/>
+
+    <flow id="car_we" type="passenger_car" route="r_we" begin="0" end="240" vehsPerHour="68" departLane="1" departSpeed="max"/>
+    <flow id="car_ew" type="passenger_car" route="r_ew" begin="0" end="240" vehsPerHour="68" departLane="1" departSpeed="max"/>
+    <flow id="car_sn" type="passenger_car" route="r_sn" begin="0" end="240" vehsPerHour="68" departLane="1" departSpeed="max"/>
+    <flow id="car_ns" type="passenger_car" route="r_ns" begin="0" end="240" vehsPerHour="68" departLane="1" departSpeed="max"/>
+
+    <personFlow id="ped_ew" type="pedestrian" begin="0" end="240" personsPerHour="90">
+        <walk edges="S2C C2N"/>
+    </personFlow>
+
+    <flow id="moto_we" type="motorcycle" route="r_we" begin="2" end="240" vehsPerHour="37" departLane="1" departSpeed="max"/>
+    <flow id="moto_ew" type="motorcycle" route="r_ew" begin="2" end="240" vehsPerHour="37" departLane="1" departSpeed="max"/>
+    <flow id="moto_sn" type="motorcycle" route="r_sn" begin="2" end="240" vehsPerHour="37" departLane="1" departSpeed="max"/>
+    <flow id="moto_ns" type="motorcycle" route="r_ns" begin="2" end="240" vehsPerHour="37" departLane="1" departSpeed="max"/>
+
+    <personFlow id="ped_we" type="pedestrian" begin="3" end="240" personsPerHour="90">
+        <walk edges="W2C C2E"/>
+    </personFlow>
+</routes>

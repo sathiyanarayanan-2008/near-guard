@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "source_type": "real_sample_frames",
+  "notes": "Real road-scene sample frames from Ultralytics assets (bus_street.jpg) and Intel IoT DevKit Apache-2.0 person-bicycle-car-detection.mp4. Small 5-frame validation sample; not representative of night, rain, or dense urban traffic.",
+  "images": [
+    {
+      "file": "fixtures/bus_street.jpg",
+      "annotations": [
+        { "class_name": "bus", "bbox": [23, 231, 805, 757] },
+        { "class_name": "pedestrian", "bbox": [49, 399, 245, 903] },
+        { "class_name": "pedestrian", "bbox": [669, 392, 810, 877] },
+        { "class_name": "pedestrian", "bbox": [222, 406, 345, 858] },
+        { "class_name": "pedestrian", "bbox": [0, 551, 63, 873] }
+      ]
+    },
+    {
+      "file": "fixtures/road_f60.jpg",
+      "annotations": [
+        { "class_name": "pedestrian", "bbox": [641, 162, 694, 255] }
+      ]
+    },
+    {
+      "file": "fixtures/road_f220.jpg",
+      "annotations": [
+        { "class_name": "car", "bbox": [0, 102, 128, 231] }
+      ]
+    },
+    {
+      "file": "fixtures/road_f340.jpg",
+      "annotations": [
+        { "class_name": "bicycle", "bbox": [662, 60, 739, 107] },
+        { "class_name": "pedestrian", "bbox": [685, 27, 722, 87] }
+      ]
+    },
+    {
+      "file": "fixtures/road_f580.jpg",
+      "annotations": [
+        { "class_name": "car", "bbox": [0, 51, 144, 159] },
+        { "class_name": "bicycle", "bbox": [646, 60, 724, 104] },
+        { "class_name": "pedestrian", "bbox": [678, 30, 712, 82] }
+      ]
+    }
+  ]
+}

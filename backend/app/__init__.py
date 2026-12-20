@@ -1,0 +1,1 @@
+"""NearGuard AI backend package."""

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/tsconfig.tsbuildinfo
+playwright-report/
+test-results/
+
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Runtime Data & Caches
+backend/data/
+backend/models/*.pt
+backend/models/*.onnx
+data/
+models/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+NearGuard_AI_Team_Hackers.zip
